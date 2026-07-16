@@ -1,0 +1,29 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Vælg en DMI-station",
+        "description": "Vælg målestationen tættest på dig. Kun aktive stationer, der måler vandtemperatur, vises.",
+        "data": {
+          "station_id": "Station"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Kunne ikke oprette forbindelse til DMI's frie data-API.",
+      "station_stale": "Denne station har ikke rapporteret vandtemperatur for nylig. Vælg venligst en anden station."
+    },
+    "abort": {
+      "already_configured": "Denne station er allerede konfigureret.",
+      "cannot_connect": "Kunne ikke oprette forbindelse til DMI's frie data-API.",
+      "no_stations": "Ingen aktive DMI-stationer med vandtemperatur blev fundet."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "water_temperature": {
+        "name": "Vandtemperatur"
+      }
+    }
+  }
+}

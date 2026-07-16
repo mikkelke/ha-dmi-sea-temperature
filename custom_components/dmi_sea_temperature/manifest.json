@@ -1,0 +1,12 @@
+{
+  "domain": "dmi_sea_temperature",
+  "name": "DMI Sea Temperature",
+  "codeowners": ["@mikkelke"],
+  "config_flow": true,
+  "documentation": "https://github.com/mikkelke/ha-dmi-sea-temperature",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/mikkelke/ha-dmi-sea-temperature/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

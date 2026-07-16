@@ -1,0 +1,29 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Choose a DMI station",
+        "description": "Pick the measuring station closest to you. Only active stations that measure water temperature are listed.",
+        "data": {
+          "station_id": "Station"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not connect to the DMI open data API.",
+      "station_stale": "This station has not reported water temperature recently. Please pick another station."
+    },
+    "abort": {
+      "already_configured": "This station is already configured.",
+      "cannot_connect": "Could not connect to the DMI open data API.",
+      "no_stations": "No active DMI stations with water temperature were found."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "water_temperature": {
+        "name": "Water temperature"
+      }
+    }
+  }
+}
